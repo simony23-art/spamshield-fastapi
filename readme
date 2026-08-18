@@ -1,0 +1,28 @@
+# SpamShield — SMS Spam Detection Web Application
+
+An end-to-end Machine Learning web application that classifies SMS messages as spam or ham, featuring dynamic feedback logging and automated model retraining.
+
+## Overview
+SpamShield trains and serves a Scikit-Learn text classification pipeline behind a FastAPI backend. User classifications can be reviewed and submitted via the UI, storing feedback into an SQLite database for active retraining.
+
+## Features
+* **ML Text Pipeline**: Preprocessing, TF-IDF vectorization, and Scikit-Learn classification.
+* **FastAPI Application**: High-performance asynchronous backend serving the saved model.
+* **Active Feedback & Retraining**: SQLite database logging user-verified inputs with dedicated retraining scripts.
+* **Web Interface**: Clean, responsive frontend built with Jinja2 templates and CSS.
+
+## Project Structure
+```text
+├── Data/
+│   └── SMSSpamCollection
+├── static/
+│   └── style.css
+├── templates/
+│   └── index.html
+├── main.py
+├── train.py
+├── retrain.py
+├── spam_model.ipynb
+├── spam_model.pkl
+├── feedback.db
+└── requirements.txt
